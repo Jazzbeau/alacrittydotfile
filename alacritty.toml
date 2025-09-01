@@ -1,0 +1,7 @@
+[font]
+normal = { family ="AtkynsonMono NF", style ="Regular" }
+bold = { family ="AtkynsonMono NF", style ="Bold" }
+italic = { family ="AtkynsonMono NF", style ="Italic" }
+bold_italic = { family ="AtkynsonMono NF", style ="Bold Italic" }
+
+size = 12.0
